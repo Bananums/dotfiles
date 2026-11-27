@@ -18,7 +18,6 @@
 
 /* --- Left Modules (Individual, Fully Rounded Blocks - With Horizontal Spacing & Simple Hover) --- */
 #workspaces,
-#custom-uptime,
 #cpu {
   background-color: #1a1b26;
   padding: 0.3rem 0.7rem;
@@ -37,12 +36,7 @@
   margin-right: 5px; /* Spacing after the workspaces module */
 }
 
-#custom-uptime {
-  margin-right: 5px; /* Spacing after the uptime module */
-}
-
 /* Simple Hover effects for individual left modules - BRIGHTER COLOR */
-#custom-uptime:hover,
 #cpu:hover {
   background-color: rgb(41, 42, 53); /* Brighter highlight */
 }
@@ -161,9 +155,6 @@
   margin-right: 7px;
 }
 
-#custom-uptime {
-  color: #babbf1;
-}
 #cpu {
   color: #c6d0f5;
 }
